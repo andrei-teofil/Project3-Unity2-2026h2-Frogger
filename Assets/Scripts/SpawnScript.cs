@@ -14,5 +14,5 @@ public class SpawnScript : MonoBehaviour
     void Update()
     {
         
-    }
 }
+    }
