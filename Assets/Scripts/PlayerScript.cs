@@ -6,7 +6,7 @@ using UnityEngine.SceneManagement;
 public class PlayerScript : MonoBehaviour
 {
     CharacterController controller;
-    const float DEATH_Y = 10;
+    const float DEATH_Y = 24;
 
     // Start is called before the first frame update
     void Start()
@@ -27,7 +27,10 @@ public class PlayerScript : MonoBehaviour
     // This is for controller collisions
     void OnControllerColliderHit(ControllerColliderHit hit)
     {
-        if (hit.gameObject.CompareTag("Car"))
+        if (
+            hit.gameObject.CompareTag("Car")
+            
+        )
         {
             SceneManager.LoadScene(0);
         }
